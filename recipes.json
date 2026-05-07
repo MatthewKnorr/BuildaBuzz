@@ -1,0 +1,1661 @@
+[
+  {
+    "name": "Adios Motherfucker",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "gin",
+      "white rum",
+      "tequila",
+      "orange liqueur",
+      "lemon lime soda",
+      "blue curacao"
+    ],
+    "garnish": "lemon wheel",
+    "method": "Build spirits and liqueurs over ice, top with lemon lime soda, and stir."
+  },
+  {
+    "name": "Air Mail",
+    "liquor": "Rum",
+    "ingredients": [
+      "white rum",
+      "lime juice",
+      "honey syrup",
+      "sparkling wine"
+    ],
+    "garnish": "lime wheel",
+    "method": "Shake rum, lime, and honey with ice, strain into a flute, and top with sparkling wine."
+  },
+  {
+    "name": "Algonquin",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "rye whiskey",
+      "dry vermouth",
+      "pineapple juice"
+    ],
+    "garnish": "none",
+    "method": "Shake with ice and strain into a chilled coupe."
+  },
+  {
+    "name": "Amaretto Sour",
+    "liquor": "Liqueur",
+    "ingredients": [
+      "amaretto",
+      "lemon juice",
+      "simple syrup",
+      "egg white"
+    ],
+    "garnish": "cherry",
+    "method": "Shake without ice, shake again with ice, then strain over fresh ice."
+  },
+  {
+    "name": "Americano",
+    "liquor": "Liqueur",
+    "ingredients": [
+      "campari",
+      "sweet vermouth",
+      "club soda"
+    ],
+    "garnish": "orange slice",
+    "method": "Build over ice and top with club soda."
+  },
+  {
+    "name": "Aperol Spritz",
+    "liquor": "Liqueur",
+    "ingredients": [
+      "aperol",
+      "sparkling wine",
+      "club soda"
+    ],
+    "garnish": "orange slice",
+    "method": "Build in a wine glass over ice and stir gently."
+  },
+  {
+    "name": "Appletini",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "apple schnapps",
+      "lemon juice",
+      "simple syrup"
+    ],
+    "garnish": "apple slice",
+    "method": "Shake with ice and strain into a chilled cocktail glass."
+  },
+  {
+    "name": "Army and Navy",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "lemon juice",
+      "orgeat",
+      "angostura bitters"
+    ],
+    "garnish": "lemon twist",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "Auld Alliance",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "scotch",
+      "amontillado sherry",
+      "honey syrup",
+      "orange bitters"
+    ],
+    "garnish": "orange peel",
+    "method": "Stir with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Aviation",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "lemon juice",
+      "maraschino liqueur",
+      "creme de violette"
+    ],
+    "garnish": "cherry",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "B-52",
+    "liquor": "Liqueur",
+    "ingredients": [
+      "coffee liqueur",
+      "irish cream",
+      "orange liqueur"
+    ],
+    "garnish": "none",
+    "method": "Layer ingredients carefully in a shot glass."
+  },
+  {
+    "name": "Bahama Mama",
+    "liquor": "Rum",
+    "ingredients": [
+      "dark rum",
+      "coconut rum",
+      "orange juice",
+      "pineapple juice",
+      "grenadine"
+    ],
+    "garnish": "pineapple wedge",
+    "method": "Shake with ice and pour into a tall glass."
+  },
+  {
+    "name": "Batanga",
+    "liquor": "Tequila",
+    "ingredients": [
+      "tequila",
+      "lime juice",
+      "cola",
+      "salt"
+    ],
+    "garnish": "lime wedge",
+    "method": "Build in a salt-rimmed glass over ice and stir."
+  },
+  {
+    "name": "Batida",
+    "liquor": "Cachaca",
+    "ingredients": [
+      "cachaca",
+      "lime juice",
+      "cream of coconut",
+      "pineapple juice"
+    ],
+    "garnish": "lime wheel",
+    "method": "Shake with ice or blend until frosty."
+  },
+  {
+    "name": "Bay Breeze",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "cranberry juice",
+      "pineapple juice"
+    ],
+    "garnish": "lime wedge",
+    "method": "Build over ice and stir."
+  },
+  {
+    "name": "Bee's Knees",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "lemon juice",
+      "honey syrup"
+    ],
+    "garnish": "lemon twist",
+    "method": "Shake with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Between the Sheets",
+    "liquor": "Brandy",
+    "ingredients": [
+      "brandy",
+      "white rum",
+      "orange liqueur",
+      "lemon juice"
+    ],
+    "garnish": "lemon twist",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "Bijou",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "sweet vermouth",
+      "green chartreuse",
+      "orange bitters"
+    ],
+    "garnish": "cherry",
+    "method": "Stir with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Black Russian",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "coffee liqueur"
+    ],
+    "garnish": "none",
+    "method": "Build over ice and stir."
+  },
+  {
+    "name": "Blackberry Bourbon Smash",
+    "liquor": "Bourbon",
+    "ingredients": [
+      "bourbon",
+      "blackberry syrup",
+      "lemon juice",
+      "mint"
+    ],
+    "garnish": "blackberries",
+    "method": "Shake with ice and strain over crushed ice."
+  },
+  {
+    "name": "Blood and Sand",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "scotch",
+      "sweet vermouth",
+      "cherry liqueur",
+      "orange juice"
+    ],
+    "garnish": "orange peel",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "Bloody Mary",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "tomato juice",
+      "lemon juice",
+      "hot sauce",
+      "worcestershire sauce"
+    ],
+    "garnish": "celery",
+    "method": "Roll with ice and pour into a tall glass."
+  },
+  {
+    "name": "Blue Hawaiian",
+    "liquor": "Rum",
+    "ingredients": [
+      "white rum",
+      "blue curacao",
+      "pineapple juice",
+      "cream of coconut"
+    ],
+    "garnish": "pineapple wedge",
+    "method": "Shake with ice or blend until frosty."
+  },
+  {
+    "name": "Blue Lagoon",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "blue curacao",
+      "lemonade"
+    ],
+    "garnish": "lemon wheel",
+    "method": "Build over ice and stir."
+  },
+  {
+    "name": "Boulevardier",
+    "liquor": "Bourbon",
+    "ingredients": [
+      "bourbon",
+      "campari",
+      "sweet vermouth"
+    ],
+    "garnish": "orange peel",
+    "method": "Stir with ice and strain over fresh ice."
+  },
+  {
+    "name": "Bourbon Renewal",
+    "liquor": "Bourbon",
+    "ingredients": [
+      "bourbon",
+      "lemon juice",
+      "creme de cassis",
+      "simple syrup",
+      "angostura bitters"
+    ],
+    "garnish": "lemon wheel",
+    "method": "Shake with ice and strain over fresh ice."
+  },
+  {
+    "name": "Bramble",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "lemon juice",
+      "simple syrup",
+      "blackberry liqueur"
+    ],
+    "garnish": "blackberries",
+    "method": "Shake gin, lemon, and syrup, pour over crushed ice, then drizzle liqueur."
+  },
+  {
+    "name": "Brandy Alexander",
+    "liquor": "Brandy",
+    "ingredients": [
+      "brandy",
+      "creme de cacao",
+      "cream"
+    ],
+    "garnish": "nutmeg",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "Brandy Crusta",
+    "liquor": "Brandy",
+    "ingredients": [
+      "brandy",
+      "orange liqueur",
+      "lemon juice",
+      "maraschino liqueur",
+      "angostura bitters"
+    ],
+    "garnish": "sugar rim, lemon peel",
+    "method": "Shake with ice and strain into a sugar-rimmed glass."
+  },
+  {
+    "name": "Brooklyn",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "rye whiskey",
+      "dry vermouth",
+      "maraschino liqueur",
+      "amaro"
+    ],
+    "garnish": "cherry",
+    "method": "Stir with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Brown Derby",
+    "liquor": "Bourbon",
+    "ingredients": [
+      "bourbon",
+      "grapefruit juice",
+      "honey syrup"
+    ],
+    "garnish": "grapefruit twist",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "Caipirinha",
+    "liquor": "Cachaca",
+    "ingredients": [
+      "cachaca",
+      "lime",
+      "sugar"
+    ],
+    "garnish": "lime wheel",
+    "method": "Muddle lime and sugar, then add cachaca and crushed ice."
+  },
+  {
+    "name": "Caipiroska",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "lime",
+      "sugar"
+    ],
+    "garnish": "lime wheel",
+    "method": "Muddle lime and sugar, add vodka and crushed ice, then stir."
+  },
+  {
+    "name": "Cantarito",
+    "liquor": "Tequila",
+    "ingredients": [
+      "tequila",
+      "lime juice",
+      "orange juice",
+      "grapefruit soda",
+      "salt"
+    ],
+    "garnish": "grapefruit wedge",
+    "method": "Build over ice and stir."
+  },
+  {
+    "name": "Cape Codder",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "cranberry juice",
+      "lime juice"
+    ],
+    "garnish": "lime wedge",
+    "method": "Build over ice and stir."
+  },
+  {
+    "name": "Champagne Cocktail",
+    "liquor": "Brandy",
+    "ingredients": [
+      "brandy",
+      "sparkling wine",
+      "angostura bitters",
+      "sugar cube"
+    ],
+    "garnish": "lemon twist",
+    "method": "Build in a flute and top with sparkling wine."
+  },
+  {
+    "name": "Champs Elysees",
+    "liquor": "Brandy",
+    "ingredients": [
+      "brandy",
+      "green chartreuse",
+      "lemon juice",
+      "simple syrup",
+      "angostura bitters"
+    ],
+    "garnish": "lemon twist",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "Chi Chi",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "pineapple juice",
+      "cream of coconut"
+    ],
+    "garnish": "pineapple wedge",
+    "method": "Shake with ice or blend until frosty."
+  },
+  {
+    "name": "Clover Club",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "lemon juice",
+      "raspberry syrup",
+      "egg white"
+    ],
+    "garnish": "raspberries",
+    "method": "Shake without ice, shake again with ice, then strain into a coupe."
+  },
+  {
+    "name": "Clover Leaf",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "lemon juice",
+      "grenadine",
+      "egg white"
+    ],
+    "garnish": "mint sprig",
+    "method": "Dry shake, shake again with ice, then strain into a coupe."
+  },
+  {
+    "name": "Corpse Reviver No. 2",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "orange liqueur",
+      "lillet blanc",
+      "lemon juice",
+      "absinthe"
+    ],
+    "garnish": "orange twist",
+    "method": "Shake with ice and strain into a rinsed coupe."
+  },
+  {
+    "name": "Cosmopolitan",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "orange liqueur",
+      "cranberry juice",
+      "lime juice"
+    ],
+    "garnish": "orange twist",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "Cuba Libre",
+    "liquor": "Rum",
+    "ingredients": [
+      "white rum",
+      "lime juice",
+      "cola"
+    ],
+    "garnish": "lime wedge",
+    "method": "Build over ice and stir."
+  },
+  {
+    "name": "Cucumber Collins",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "lemon juice",
+      "simple syrup",
+      "cucumber",
+      "club soda"
+    ],
+    "garnish": "cucumber",
+    "method": "Shake everything but soda with ice, strain over ice, and top with soda."
+  },
+  {
+    "name": "Daiquiri",
+    "liquor": "Rum",
+    "ingredients": [
+      "white rum",
+      "lime juice",
+      "simple syrup"
+    ],
+    "garnish": "lime wheel",
+    "method": "Shake with ice and strain into a chilled coupe."
+  },
+  {
+    "name": "Dark and Stormy",
+    "liquor": "Rum",
+    "ingredients": [
+      "dark rum",
+      "lime juice",
+      "ginger beer"
+    ],
+    "garnish": "lime wedge",
+    "method": "Build over ice with ginger beer, then float the rum."
+  },
+  {
+    "name": "Dirty Martini",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "dry vermouth",
+      "olive brine"
+    ],
+    "garnish": "olives",
+    "method": "Stir or shake with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Division Bell",
+    "liquor": "Mezcal",
+    "ingredients": [
+      "mezcal",
+      "aperol",
+      "maraschino liqueur",
+      "lime juice"
+    ],
+    "garnish": "grapefruit peel",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "Eastside",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "lime juice",
+      "simple syrup",
+      "cucumber",
+      "mint"
+    ],
+    "garnish": "mint sprig",
+    "method": "Shake with ice and strain into a chilled glass."
+  },
+  {
+    "name": "El Diablo",
+    "liquor": "Tequila",
+    "ingredients": [
+      "tequila",
+      "lime juice",
+      "creme de cassis",
+      "ginger beer"
+    ],
+    "garnish": "lime wedge",
+    "method": "Build over ice and stir gently."
+  },
+  {
+    "name": "El Presidente",
+    "liquor": "Rum",
+    "ingredients": [
+      "white rum",
+      "dry vermouth",
+      "orange liqueur",
+      "grenadine"
+    ],
+    "garnish": "orange peel",
+    "method": "Stir with ice and strain into a coupe."
+  },
+  {
+    "name": "Espresso Martini",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "coffee liqueur",
+      "espresso",
+      "simple syrup"
+    ],
+    "garnish": "coffee beans",
+    "method": "Shake hard with ice and strain into a coupe."
+  },
+  {
+    "name": "Floradora",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "lime juice",
+      "raspberry syrup",
+      "ginger ale"
+    ],
+    "garnish": "raspberries",
+    "method": "Shake gin, lime, and syrup with ice, strain over ice, and top with ginger ale."
+  },
+  {
+    "name": "Fog Cutter",
+    "liquor": "Rum",
+    "ingredients": [
+      "white rum",
+      "brandy",
+      "gin",
+      "orange juice",
+      "lemon juice",
+      "orgeat",
+      "sherry"
+    ],
+    "garnish": "mint sprig",
+    "method": "Shake with ice, pour over crushed ice, and float sherry."
+  },
+  {
+    "name": "French 75",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "lemon juice",
+      "simple syrup",
+      "sparkling wine"
+    ],
+    "garnish": "lemon twist",
+    "method": "Shake gin, lemon, and syrup, strain into flute, and top with wine."
+  },
+  {
+    "name": "Gimlet",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "lime juice",
+      "simple syrup"
+    ],
+    "garnish": "lime wheel",
+    "method": "Shake with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Gin and Tonic",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "tonic water"
+    ],
+    "garnish": "lime wedge",
+    "method": "Build over ice and stir gently."
+  },
+  {
+    "name": "Gin Fizz",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "lemon juice",
+      "simple syrup",
+      "club soda"
+    ],
+    "garnish": "lemon wheel",
+    "method": "Shake gin, lemon, and syrup, pour into a glass, and top with soda."
+  },
+  {
+    "name": "Godfather",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "scotch",
+      "amaretto"
+    ],
+    "garnish": "orange peel",
+    "method": "Build over ice and stir."
+  },
+  {
+    "name": "Gold Cadillac",
+    "liquor": "Liqueur",
+    "ingredients": [
+      "galliano",
+      "creme de cacao",
+      "cream"
+    ],
+    "garnish": "nutmeg",
+    "method": "Shake with ice and strain into a chilled coupe."
+  },
+  {
+    "name": "Gold Rush",
+    "liquor": "Bourbon",
+    "ingredients": [
+      "bourbon",
+      "lemon juice",
+      "honey syrup"
+    ],
+    "garnish": "lemon twist",
+    "method": "Shake with ice and strain over fresh ice."
+  },
+  {
+    "name": "Grasshopper",
+    "liquor": "Liqueur",
+    "ingredients": [
+      "creme de menthe",
+      "creme de cacao",
+      "cream"
+    ],
+    "garnish": "chocolate",
+    "method": "Shake with ice and strain into a chilled coupe."
+  },
+  {
+    "name": "Harvey Wallbanger",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "orange juice",
+      "galliano"
+    ],
+    "garnish": "orange slice",
+    "method": "Build vodka and orange juice over ice, then float Galliano."
+  },
+  {
+    "name": "Horse's Neck",
+    "liquor": "Brandy",
+    "ingredients": [
+      "brandy",
+      "ginger ale",
+      "angostura bitters"
+    ],
+    "garnish": "lemon peel",
+    "method": "Build over ice and stir gently."
+  },
+  {
+    "name": "Hugo Spritz",
+    "liquor": "Liqueur",
+    "ingredients": [
+      "elderflower liqueur",
+      "sparkling wine",
+      "club soda",
+      "mint"
+    ],
+    "garnish": "mint sprig",
+    "method": "Build over ice in a wine glass and stir gently."
+  },
+  {
+    "name": "Hurricane",
+    "liquor": "Rum",
+    "ingredients": [
+      "dark rum",
+      "white rum",
+      "passion fruit syrup",
+      "lemon juice",
+      "grenadine"
+    ],
+    "garnish": "orange slice",
+    "method": "Shake with ice and pour into a tall glass."
+  },
+  {
+    "name": "Irish Coffee",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "irish whiskey",
+      "coffee",
+      "brown sugar",
+      "cream"
+    ],
+    "garnish": "none",
+    "method": "Build hot coffee, whiskey, and sugar in a warm glass, then float cream."
+  },
+  {
+    "name": "Jack Rose",
+    "liquor": "Brandy",
+    "ingredients": [
+      "apple brandy",
+      "lime juice",
+      "grenadine"
+    ],
+    "garnish": "lime wheel",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "Japanese Cocktail",
+    "liquor": "Brandy",
+    "ingredients": [
+      "brandy",
+      "orgeat",
+      "angostura bitters"
+    ],
+    "garnish": "lemon peel",
+    "method": "Stir with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Jungle Bird",
+    "liquor": "Rum",
+    "ingredients": [
+      "dark rum",
+      "campari",
+      "pineapple juice",
+      "lime juice",
+      "simple syrup"
+    ],
+    "garnish": "pineapple fronds",
+    "method": "Shake with ice and strain over fresh ice."
+  },
+  {
+    "name": "Kamikaze",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "orange liqueur",
+      "lime juice"
+    ],
+    "garnish": "lime wedge",
+    "method": "Shake with ice and strain into a small glass."
+  },
+  {
+    "name": "Kentucky Buck",
+    "liquor": "Bourbon",
+    "ingredients": [
+      "bourbon",
+      "lemon juice",
+      "simple syrup",
+      "ginger beer",
+      "angostura bitters"
+    ],
+    "garnish": "lemon wheel",
+    "method": "Shake everything but ginger beer, pour over ice, and top with ginger beer."
+  },
+  {
+    "name": "Last Word",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "green chartreuse",
+      "maraschino liqueur",
+      "lime juice"
+    ],
+    "garnish": "cherry",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "Lemon Drop",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "lemon juice",
+      "simple syrup"
+    ],
+    "garnish": "sugar rim, lemon twist",
+    "method": "Shake with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Madras",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "cranberry juice",
+      "orange juice"
+    ],
+    "garnish": "lime wedge",
+    "method": "Build over ice and stir."
+  },
+  {
+    "name": "Mai Tai",
+    "liquor": "Rum",
+    "ingredients": [
+      "white rum",
+      "dark rum",
+      "lime juice",
+      "orange liqueur",
+      "orgeat"
+    ],
+    "garnish": "mint sprig",
+    "method": "Shake with ice and strain over crushed ice."
+  },
+  {
+    "name": "Manhattan",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "rye whiskey",
+      "sweet vermouth",
+      "angostura bitters"
+    ],
+    "garnish": "brandied cherry",
+    "method": "Stir with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Margarita",
+    "liquor": "Tequila",
+    "ingredients": [
+      "tequila",
+      "lime juice",
+      "orange liqueur"
+    ],
+    "garnish": "salt rim, lime wheel",
+    "method": "Shake with ice and strain into a rocks glass."
+  },
+  {
+    "name": "Martinez",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "sweet vermouth",
+      "maraschino liqueur",
+      "orange bitters"
+    ],
+    "garnish": "lemon twist",
+    "method": "Stir with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Martini",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "dry vermouth",
+      "orange bitters"
+    ],
+    "garnish": "olive or lemon twist",
+    "method": "Stir with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Mary Pickford",
+    "liquor": "Rum",
+    "ingredients": [
+      "white rum",
+      "pineapple juice",
+      "grenadine",
+      "maraschino liqueur"
+    ],
+    "garnish": "cherry",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "Metropolitan",
+    "liquor": "Brandy",
+    "ingredients": [
+      "brandy",
+      "sweet vermouth",
+      "simple syrup",
+      "angostura bitters"
+    ],
+    "garnish": "cherry",
+    "method": "Stir with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Mexican Firing Squad",
+    "liquor": "Tequila",
+    "ingredients": [
+      "tequila",
+      "lime juice",
+      "grenadine",
+      "angostura bitters"
+    ],
+    "garnish": "lime wheel",
+    "method": "Shake with ice and strain over fresh ice."
+  },
+  {
+    "name": "Mezcal Margarita",
+    "liquor": "Mezcal",
+    "ingredients": [
+      "mezcal",
+      "lime juice",
+      "orange liqueur"
+    ],
+    "garnish": "salt rim, lime wheel",
+    "method": "Shake with ice and strain over fresh ice."
+  },
+  {
+    "name": "Mezcal Mule",
+    "liquor": "Mezcal",
+    "ingredients": [
+      "mezcal",
+      "lime juice",
+      "ginger beer"
+    ],
+    "garnish": "lime wedge",
+    "method": "Build over ice and stir."
+  },
+  {
+    "name": "Mint Julep",
+    "liquor": "Bourbon",
+    "ingredients": [
+      "bourbon",
+      "simple syrup",
+      "mint"
+    ],
+    "garnish": "mint sprig",
+    "method": "Muddle mint lightly, add bourbon and syrup, then pack with crushed ice."
+  },
+  {
+    "name": "Missionary Downfall",
+    "liquor": "Rum",
+    "ingredients": [
+      "white rum",
+      "peach liqueur",
+      "lime juice",
+      "honey syrup",
+      "mint",
+      "pineapple juice"
+    ],
+    "garnish": "mint sprig",
+    "method": "Blend with crushed ice until smooth."
+  },
+  {
+    "name": "Mojito",
+    "liquor": "Rum",
+    "ingredients": [
+      "white rum",
+      "lime juice",
+      "simple syrup",
+      "mint",
+      "club soda"
+    ],
+    "garnish": "mint sprig",
+    "method": "Muddle mint gently, add rum, lime, and syrup, then top with soda."
+  },
+  {
+    "name": "Moscow Mule",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "lime juice",
+      "ginger beer"
+    ],
+    "garnish": "lime wedge",
+    "method": "Build over ice and stir briefly."
+  },
+  {
+    "name": "Naked and Famous",
+    "liquor": "Mezcal",
+    "ingredients": [
+      "mezcal",
+      "aperol",
+      "yellow chartreuse",
+      "lime juice"
+    ],
+    "garnish": "lime wheel",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "Negroni",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "campari",
+      "sweet vermouth"
+    ],
+    "garnish": "orange peel",
+    "method": "Stir with ice and strain over fresh ice."
+  },
+  {
+    "name": "Nuclear Daiquiri",
+    "liquor": "Rum",
+    "ingredients": [
+      "white rum",
+      "green chartreuse",
+      "falernum",
+      "lime juice"
+    ],
+    "garnish": "lime wheel",
+    "method": "Shake with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Oaxaca Old Fashioned",
+    "liquor": "Mezcal",
+    "ingredients": [
+      "mezcal",
+      "tequila",
+      "agave syrup",
+      "angostura bitters"
+    ],
+    "garnish": "orange peel",
+    "method": "Stir with ice and strain over fresh ice."
+  },
+  {
+    "name": "Old Fashioned",
+    "liquor": "Bourbon",
+    "ingredients": [
+      "bourbon",
+      "simple syrup",
+      "angostura bitters"
+    ],
+    "garnish": "orange peel",
+    "method": "Stir over ice until chilled and fragrant."
+  },
+  {
+    "name": "Painkiller",
+    "liquor": "Rum",
+    "ingredients": [
+      "dark rum",
+      "pineapple juice",
+      "orange juice",
+      "cream of coconut"
+    ],
+    "garnish": "nutmeg",
+    "method": "Shake with ice and pour over crushed ice."
+  },
+  {
+    "name": "Paloma",
+    "liquor": "Tequila",
+    "ingredients": [
+      "tequila",
+      "lime juice",
+      "grapefruit soda"
+    ],
+    "garnish": "salt rim, grapefruit wedge",
+    "method": "Build over ice and stir."
+  },
+  {
+    "name": "Paper Plane",
+    "liquor": "Bourbon",
+    "ingredients": [
+      "bourbon",
+      "amaro nonino",
+      "aperol",
+      "lemon juice"
+    ],
+    "garnish": "lemon twist",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "Pegu Club",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "orange liqueur",
+      "lime juice",
+      "angostura bitters",
+      "orange bitters"
+    ],
+    "garnish": "lime wheel",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "Penicillin",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "scotch",
+      "lemon juice",
+      "honey syrup",
+      "ginger syrup"
+    ],
+    "garnish": "candied ginger",
+    "method": "Shake with ice and strain over fresh ice."
+  },
+  {
+    "name": "Pina Colada",
+    "liquor": "Rum",
+    "ingredients": [
+      "white rum",
+      "pineapple juice",
+      "cream of coconut"
+    ],
+    "garnish": "pineapple wedge",
+    "method": "Shake with ice or blend until frosty."
+  },
+  {
+    "name": "Pisco Sour",
+    "liquor": "Brandy",
+    "ingredients": [
+      "peruvian pisco",
+      "lime juice",
+      "simple syrup",
+      "egg white",
+      "angostura bitters"
+    ],
+    "garnish": "bitters",
+    "method": "Dry shake, shake again with ice, then strain into a coupe."
+  },
+  {
+    "name": "Planter's Punch",
+    "liquor": "Rum",
+    "ingredients": [
+      "dark rum",
+      "lime juice",
+      "simple syrup",
+      "grenadine",
+      "angostura bitters"
+    ],
+    "garnish": "mint sprig",
+    "method": "Shake with ice and pour over fresh ice."
+  },
+  {
+    "name": "Queen's Park Swizzle",
+    "liquor": "Rum",
+    "ingredients": [
+      "dark rum",
+      "lime juice",
+      "simple syrup",
+      "mint",
+      "angostura bitters"
+    ],
+    "garnish": "mint sprig",
+    "method": "Swizzle with crushed ice and top with bitters."
+  },
+  {
+    "name": "Rabo de Galo",
+    "liquor": "Cachaca",
+    "ingredients": [
+      "cachaca",
+      "sweet vermouth",
+      "amaro"
+    ],
+    "garnish": "orange peel",
+    "method": "Stir with ice and strain over fresh ice."
+  },
+  {
+    "name": "Ramos Gin Fizz",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "lemon juice",
+      "lime juice",
+      "simple syrup",
+      "cream",
+      "egg white",
+      "orange flower water",
+      "club soda"
+    ],
+    "garnish": "none",
+    "method": "Shake hard with ice, strain into a tall glass, and top with club soda."
+  },
+  {
+    "name": "Ranch Water",
+    "liquor": "Tequila",
+    "ingredients": [
+      "tequila",
+      "lime juice",
+      "sparkling water"
+    ],
+    "garnish": "lime wedge",
+    "method": "Build over ice and stir."
+  },
+  {
+    "name": "Red Hook",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "rye whiskey",
+      "punt e mes",
+      "maraschino liqueur"
+    ],
+    "garnish": "cherry",
+    "method": "Stir with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Rob Roy",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "scotch",
+      "sweet vermouth",
+      "angostura bitters"
+    ],
+    "garnish": "cherry",
+    "method": "Stir with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Rosita",
+    "liquor": "Tequila",
+    "ingredients": [
+      "tequila",
+      "campari",
+      "sweet vermouth",
+      "dry vermouth",
+      "angostura bitters"
+    ],
+    "garnish": "lemon twist",
+    "method": "Stir with ice and strain over fresh ice."
+  },
+  {
+    "name": "Rum Runner",
+    "liquor": "Rum",
+    "ingredients": [
+      "dark rum",
+      "blackberry liqueur",
+      "banana liqueur",
+      "orange juice",
+      "pineapple juice",
+      "grenadine"
+    ],
+    "garnish": "orange slice",
+    "method": "Shake with ice and pour into a tall glass."
+  },
+  {
+    "name": "Rusty Nail",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "scotch",
+      "drambuie"
+    ],
+    "garnish": "lemon twist",
+    "method": "Build over ice and stir."
+  },
+  {
+    "name": "Salty Dog",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "grapefruit juice",
+      "salt"
+    ],
+    "garnish": "grapefruit wedge",
+    "method": "Build in a salt-rimmed glass over ice and stir."
+  },
+  {
+    "name": "Sangria",
+    "liquor": "Wine",
+    "ingredients": [
+      "red wine",
+      "orange juice",
+      "brandy",
+      "simple syrup",
+      "club soda"
+    ],
+    "garnish": "orange slice",
+    "method": "Build wine, brandy, juice, and syrup over ice, then top with club soda."
+  },
+  {
+    "name": "Sazerac",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "rye whiskey",
+      "simple syrup",
+      "peychaud bitters",
+      "absinthe"
+    ],
+    "garnish": "lemon peel",
+    "method": "Stir with ice and strain into an absinthe-rinsed glass."
+  },
+  {
+    "name": "Scofflaw",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "rye whiskey",
+      "dry vermouth",
+      "lemon juice",
+      "grenadine",
+      "orange bitters"
+    ],
+    "garnish": "orange peel",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "Screwdriver",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "orange juice"
+    ],
+    "garnish": "orange slice",
+    "method": "Build over ice and stir."
+  },
+  {
+    "name": "Sea Breeze",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "cranberry juice",
+      "grapefruit juice"
+    ],
+    "garnish": "lime wedge",
+    "method": "Build over ice and stir."
+  },
+  {
+    "name": "Sex on the Beach",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "peach schnapps",
+      "orange juice",
+      "cranberry juice"
+    ],
+    "garnish": "orange slice",
+    "method": "Build over ice and stir."
+  },
+  {
+    "name": "Sherry Cobbler",
+    "liquor": "Wine",
+    "ingredients": [
+      "sherry",
+      "simple syrup",
+      "orange"
+    ],
+    "garnish": "berries",
+    "method": "Shake with crushed ice and pour into a goblet."
+  },
+  {
+    "name": "Sidecar",
+    "liquor": "Brandy",
+    "ingredients": [
+      "brandy",
+      "orange liqueur",
+      "lemon juice"
+    ],
+    "garnish": "sugar rim, orange twist",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "Siesta",
+    "liquor": "Tequila",
+    "ingredients": [
+      "tequila",
+      "campari",
+      "lime juice",
+      "grapefruit juice",
+      "simple syrup"
+    ],
+    "garnish": "grapefruit peel",
+    "method": "Shake with ice and strain into a coupe."
+  },
+  {
+    "name": "Singapore Sling",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "cherry liqueur",
+      "orange liqueur",
+      "benedictine",
+      "pineapple juice",
+      "lime juice",
+      "grenadine",
+      "angostura bitters"
+    ],
+    "garnish": "cherry, pineapple wedge",
+    "method": "Shake with ice and strain into a tall glass."
+  },
+  {
+    "name": "Southside",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "lime juice",
+      "simple syrup",
+      "mint"
+    ],
+    "garnish": "mint sprig",
+    "method": "Shake with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Stinger",
+    "liquor": "Brandy",
+    "ingredients": [
+      "brandy",
+      "creme de menthe"
+    ],
+    "garnish": "mint sprig",
+    "method": "Shake with ice and strain into a coupe or serve over crushed ice."
+  },
+  {
+    "name": "Tequila Sour",
+    "liquor": "Tequila",
+    "ingredients": [
+      "tequila",
+      "lemon juice",
+      "simple syrup",
+      "egg white"
+    ],
+    "garnish": "lemon wheel",
+    "method": "Dry shake, shake again with ice, then strain over fresh ice."
+  },
+  {
+    "name": "Tequila Sunrise",
+    "liquor": "Tequila",
+    "ingredients": [
+      "tequila",
+      "orange juice",
+      "grenadine"
+    ],
+    "garnish": "orange slice",
+    "method": "Build tequila and orange juice over ice, then sink grenadine."
+  },
+  {
+    "name": "Tipperary",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "irish whiskey",
+      "sweet vermouth",
+      "green chartreuse",
+      "angostura bitters"
+    ],
+    "garnish": "orange peel",
+    "method": "Stir with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Tom Collins",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "lemon juice",
+      "simple syrup",
+      "club soda"
+    ],
+    "garnish": "lemon wheel",
+    "method": "Shake the first three ingredients, pour over ice, and top with soda."
+  },
+  {
+    "name": "Tommy's Margarita",
+    "liquor": "Tequila",
+    "ingredients": [
+      "tequila",
+      "lime juice",
+      "agave syrup"
+    ],
+    "garnish": "lime wheel",
+    "method": "Shake with ice and strain over fresh ice."
+  },
+  {
+    "name": "Toronto",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "rye whiskey",
+      "fernet",
+      "simple syrup",
+      "angostura bitters"
+    ],
+    "garnish": "orange twist",
+    "method": "Stir with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Tuxedo No. 2",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "dry vermouth",
+      "maraschino liqueur",
+      "absinthe",
+      "orange bitters"
+    ],
+    "garnish": "lemon twist",
+    "method": "Stir with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Vesper",
+    "liquor": "Gin",
+    "ingredients": [
+      "gin",
+      "vodka",
+      "lillet blanc"
+    ],
+    "garnish": "lemon twist",
+    "method": "Stir with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Vieux Carre",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "rye whiskey",
+      "brandy",
+      "sweet vermouth",
+      "benedictine",
+      "peychaud bitters",
+      "angostura bitters"
+    ],
+    "garnish": "lemon peel",
+    "method": "Stir with ice and strain over fresh ice."
+  },
+  {
+    "name": "Vodka Collins",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "lemon juice",
+      "simple syrup",
+      "club soda"
+    ],
+    "garnish": "lemon wheel",
+    "method": "Shake vodka, lemon, and syrup, pour over ice, and top with club soda."
+  },
+  {
+    "name": "Vodka Martini",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "dry vermouth"
+    ],
+    "garnish": "olive or lemon twist",
+    "method": "Stir with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Ward Eight",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "rye whiskey",
+      "lemon juice",
+      "orange juice",
+      "grenadine"
+    ],
+    "garnish": "cherry",
+    "method": "Shake with ice and strain into a chilled glass."
+  },
+  {
+    "name": "Whiskey Sour",
+    "liquor": "Whiskey",
+    "ingredients": [
+      "whiskey",
+      "lemon juice",
+      "simple syrup"
+    ],
+    "garnish": "cherry, lemon wheel",
+    "method": "Shake with ice and strain over fresh ice."
+  },
+  {
+    "name": "White Russian",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "coffee liqueur",
+      "cream"
+    ],
+    "garnish": "none",
+    "method": "Build over ice and gently stir."
+  },
+  {
+    "name": "Woo Woo",
+    "liquor": "Vodka",
+    "ingredients": [
+      "vodka",
+      "peach schnapps",
+      "cranberry juice"
+    ],
+    "garnish": "lime wedge",
+    "method": "Build over ice and stir."
+  },
+  {
+    "name": "Zombie",
+    "liquor": "Rum",
+    "ingredients": [
+      "dark rum",
+      "white rum",
+      "overproof rum",
+      "lime juice",
+      "grapefruit juice",
+      "cinnamon syrup",
+      "grenadine",
+      "angostura bitters"
+    ],
+    "garnish": "mint sprig",
+    "method": "Shake with ice and pour over crushed ice."
+  }
+]

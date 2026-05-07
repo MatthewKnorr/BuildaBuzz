@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Build a Buzz!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bubble-field" aria-hidden="true"></div>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Home bar recipe finder</p>
+        <h1>Build a <span class="buzz-word">Buzz!</span></h1>
+        <p class="subhead">
+          Enter what you have, then see what you can make now and what you are
+          only one or two ingredients away from.
+        </p>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <nav class="view-tabs" aria-label="App views">
+        <button type="button" class="view-tab active" data-view="builder">My Bar Shelf</button>
+        <button type="button" class="view-tab" data-view="recipes">Recipe Catalog</button>
+      </nav>
+
+      <div class="app-view active" data-view-panel="builder">
+        <section class="bar-shelf-panel" aria-label="Ingredient finder">
+          <div class="ingredient-entry">
+            <label for="ingredient-input">Ingredients you have</label>
+            <div class="ingredient-entry-controls">
+              <input
+                id="ingredient-input"
+                type="text"
+                placeholder="vodka, lemon juice, simple syrup..."
+                autocomplete="off"
+              />
+              <button id="add-ingredient-button" type="button">Add</button>
+            </div>
+            <p class="hint">
+              Add ingredients one at a time, or paste a comma-separated list.
+            </p>
+          </div>
+
+          <div class="ingredient-picker" aria-label="Choose ingredients by category">
+            <div class="ingredient-picker-header">
+              <div>
+                <h2>Add from lists</h2>
+                <p class="hint">Ingredient lists stay hidden until you open a tab. Select everything you have and your shelf updates right away.</p>
+              </div>
+              <p id="ingredient-picker-count" class="picker-count">0 selected</p>
+            </div>
+            <nav id="ingredient-category-tabs" class="ingredient-tabs" aria-label="Ingredient category tabs"></nav>
+            <div id="ingredient-options" class="ingredient-options"></div>
+          </div>
+
+          <div class="shelf-toolbar">
+            <div>
+              <h2>Your shelf</h2>
+              <p id="shelf-count">No ingredients yet</p>
+            </div>
+            <button id="clear-shelf-button" type="button" class="button-secondary">Clear</button>
+          </div>
+          <div id="selected-ingredients" class="chips empty-state">
+            Add ingredients to start matching drinks.
+          </div>
+        </section>
+
+        <section class="results-panel" aria-label="Drink matches">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Matches</p>
+              <h2>What you can make</h2>
+              <p class="hint">Add ingredients to see drinks you can make or almost make.</p>
+            </div>
+            <select id="match-filter" aria-label="Filter drink matches">
+              <option value="all">All matches</option>
+              <option value="ready">Ready now</option>
+              <option value="near">Missing 1-2</option>
+            </select>
+          </div>
+          <div id="match-summary" class="summary-strip"></div>
+          <div id="drink-results" class="drink-grid"></div>
+        </section>
+      </div>
+
+      <section class="recipe-panel app-view" data-view-panel="recipes" aria-label="Recipe browser">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Browse</p>
+            <h2>Recipe Catalog</h2>
+            <p class="hint">Every recipe in the app, sorted A-Z. Use the category tabs to filter by spirit type.</p>
+          </div>
+          <input
+            id="recipe-search"
+            type="search"
+            placeholder="Search recipes"
+            aria-label="Search recipes"
+          />
+        </div>
+        <nav id="spirit-tabs" class="recipe-tabs" aria-label="Spirit recipe tabs"></nav>
+        <div id="recipe-list" class="recipe-list"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
