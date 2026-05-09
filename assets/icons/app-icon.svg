@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Build a Buzz app icon</title>
+  <desc id="desc">A cocktail glass with bubbles on a deep jade background.</desc>
+  <rect width="512" height="512" rx="112" fill="#276a5c"/>
+  <circle cx="410" cy="95" r="62" fill="#7fb99f" opacity=".38"/>
+  <circle cx="92" cy="398" r="86" fill="#7a4a70" opacity=".22"/>
+  <path fill="#eff8f3" d="M146 142h220c10 0 16 11 11 20L282 318v61h54c12 0 22 10 22 22s-10 22-22 22H176c-12 0-22-10-22-22s10-22 22-22h54v-61l-95-156c-5-9 1-20 11-20Z"/>
+  <path fill="#b8bf78" d="M182 186h148l-34 56H216l-34-56Z"/>
+  <path fill="#7fb99f" d="M214 242h84l-42 69-42-69Z"/>
+  <circle cx="354" cy="134" r="18" fill="#fdfffc" opacity=".92"/>
+  <circle cx="384" cy="177" r="11" fill="#fdfffc" opacity=".78"/>
+  <circle cx="329" cy="88" r="10" fill="#fdfffc" opacity=".72"/>
+  <path fill="#18302b" opacity=".18" d="M230 318h52v61h-52z"/>
+</svg>

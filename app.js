@@ -186,6 +186,14 @@ const recipeSearch = document.querySelector("#recipe-search");
 const viewTabs = document.querySelectorAll("[data-view]");
 const viewPanels = document.querySelectorAll("[data-view-panel]");
 const bubbleField = document.querySelector(".bubble-field");
+const installCard = document.querySelector("#install-card");
+const installButton = document.querySelector("#install-button");
+const installDismiss = document.querySelector("#install-dismiss");
+const appStatus = document.querySelector("#app-status");
+
+let deferredInstallPrompt = null;
+let statusMessageTimer = 0;
+const installDismissedKey = "build-a-buzz:install-dismissed";
 
 function normalizeIngredient(value) {
   const clean = value.trim().toLowerCase().replace(/\s+/g, " ");
@@ -664,7 +672,7 @@ function recipeIngredientLabel(recipe, ingredient) {
   return `${getIngredientAmount(recipe, ingredient)} ${titleCase(ingredient)}`;
 }
 
-function showView(view) {
+function showView(view, options = {}) {
   state.activeView = view;
   if (view === "recipes") {
     state.activeLiquor = "All";
@@ -689,6 +697,125 @@ function showView(view) {
     panel.classList.toggle("active", panel.dataset.viewPanel === view);
   });
 
+  if (!options.skipUrlUpdate && window.history?.replaceState) {
+    const url = new URL(window.location.href);
+    if (view === "recipes") {
+      url.searchParams.set("view", "recipes");
+    } else {
+      url.searchParams.delete("view");
+    }
+    window.history.replaceState({}, "", `${url.pathname}${url.search}${url.hash}`);
+  }
+}
+
+function getInitialView() {
+  return new URLSearchParams(window.location.search).get("view") === "recipes"
+    ? "recipes"
+    : "builder";
+}
+
+function isInstalledApp() {
+  return window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone;
+}
+
+function isIosSafari() {
+  const platform = navigator.platform || "";
+  const userAgent = navigator.userAgent || "";
+  const isIos = /iPad|iPhone|iPod/.test(platform) || (platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  return isIos && /Safari/.test(userAgent) && !/CriOS|FxiOS|EdgiOS/.test(userAgent);
+}
+
+function wasInstallDismissed() {
+  try {
+    return localStorage.getItem(installDismissedKey) === "true";
+  } catch (error) {
+    return false;
+  }
+}
+
+function setInstallDismissed() {
+  try {
+    localStorage.setItem(installDismissedKey, "true");
+  } catch (error) {
+    console.warn("Could not save install preference.", error);
+  }
+}
+
+function updateInstallCard() {
+  if (!installCard || isInstalledApp() || wasInstallDismissed()) {
+    if (installCard) installCard.hidden = true;
+    return;
+  }
+
+  const canPrompt = Boolean(deferredInstallPrompt);
+  const canGuideIos = isIosSafari();
+  installCard.hidden = !(canPrompt || canGuideIos);
+  if (installButton) {
+    installButton.textContent = canPrompt ? "Install App" : "Add to Home Screen";
+  }
+}
+
+function showStatusMessage(message) {
+  if (!appStatus) return;
+  window.clearTimeout(statusMessageTimer);
+  appStatus.textContent = message;
+  appStatus.classList.add("visible");
+  statusMessageTimer = window.setTimeout(() => {
+    appStatus.classList.remove("visible");
+  }, 3600);
+}
+
+function registerServiceWorker() {
+  if (!("serviceWorker" in navigator) || !window.isSecureContext) return;
+
+  window.addEventListener("load", async () => {
+    try {
+      const registration = await navigator.serviceWorker.register("./sw.js", { scope: "./" });
+      if (registration.waiting) showStatusMessage("A fresh version is ready for your next launch.");
+
+      registration.addEventListener("updatefound", () => {
+        const worker = registration.installing;
+        if (!worker) return;
+        worker.addEventListener("statechange", () => {
+          if (worker.state === "installed" && navigator.serviceWorker.controller) {
+            showStatusMessage("Build a Buzz updated and is ready offline.");
+          }
+        });
+      });
+    } catch (error) {
+      console.warn("Service worker registration failed.", error);
+    }
+  });
+}
+
+function initPwa() {
+  document.body.classList.toggle("is-installed-app", isInstalledApp());
+  registerServiceWorker();
+  updateInstallCard();
+
+  window.addEventListener("beforeinstallprompt", (event) => {
+    event.preventDefault();
+    deferredInstallPrompt = event;
+    updateInstallCard();
+  });
+
+  window.addEventListener("appinstalled", () => {
+    deferredInstallPrompt = null;
+    document.body.classList.add("is-installed-app");
+    if (installCard) installCard.hidden = true;
+    showStatusMessage("Installed. Build a Buzz now works like an app.");
+  });
+
+  const displayModeQuery = window.matchMedia("(display-mode: standalone)");
+  const onDisplayModeChange = (event) => {
+    document.body.classList.toggle("is-installed-app", event.matches);
+    updateInstallCard();
+  };
+  if (displayModeQuery.addEventListener) {
+    displayModeQuery.addEventListener("change", onDisplayModeChange);
+  } else if (displayModeQuery.addListener) {
+    displayModeQuery.addListener(onDisplayModeChange);
+  }
 }
 
 function renderSummary(matches) {
@@ -1067,11 +1194,14 @@ function renderBuilder() {
 
 async function init() {
   createBubbles();
-  showView("builder");
+  initPwa();
+  const initialView = getInitialView();
+  showView("builder", { skipUrlUpdate: true });
 
   try {
     await loadData();
     render();
+    if (initialView === "recipes") showView("recipes", { skipUrlUpdate: true });
   } catch (error) {
     console.error(error);
     showDataLoadError();
@@ -1107,6 +1237,31 @@ recipeSearch.addEventListener("input", (event) => {
 viewTabs.forEach((tab) => {
   tab.addEventListener("click", () => showView(tab.dataset.view));
 });
+
+if (installButton) {
+  installButton.addEventListener("click", async () => {
+    if (!deferredInstallPrompt) {
+      showStatusMessage("On iPhone or iPad, use Share, then Add to Home Screen.");
+      return;
+    }
+
+    deferredInstallPrompt.prompt();
+    const choice = await deferredInstallPrompt.userChoice;
+    deferredInstallPrompt = null;
+    if (choice.outcome === "accepted") {
+      if (installCard) installCard.hidden = true;
+    } else {
+      updateInstallCard();
+    }
+  });
+}
+
+if (installDismiss) {
+  installDismiss.addEventListener("click", () => {
+    setInstallDismissed();
+    updateInstallCard();
+  });
+}
 
 window.addEventListener("scroll", throttleWithFrame(loadMoreMatchesIfNeeded), { passive: true });
 recipeList.addEventListener("scroll", throttleWithFrame(loadMoreRecipesIfNeeded), { passive: true });

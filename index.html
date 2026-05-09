@@ -3,10 +3,26 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#276a5c" />
+    <meta name="color-scheme" content="light" />
+    <meta name="application-name" content="Build a Buzz!" />
+    <meta name="apple-mobile-web-app-title" content="Build Buzz" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta
+      name="description"
+      content="Find cocktail recipes you can make from the ingredients on your home bar shelf."
+    />
     <title>Build a Buzz!</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/app-icon-192.png" />
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div id="app-status" class="app-status" role="status" aria-live="polite"></div>
     <div class="bubble-field" aria-hidden="true"></div>
     <header class="app-header">
       <div>
@@ -24,6 +40,20 @@
         <button type="button" class="view-tab active" data-view="builder">My Bar Shelf</button>
         <button type="button" class="view-tab" data-view="recipes">Recipe Catalog</button>
       </nav>
+
+      <section id="install-card" class="install-card" aria-label="Install Build a Buzz" hidden>
+        <div>
+          <p class="eyebrow">Install app</p>
+          <h2>Build a Buzz, right from your home screen.</h2>
+          <p class="hint">
+            Install for faster access, offline recipe browsing, and a standalone app window.
+          </p>
+        </div>
+        <div class="install-actions">
+          <button id="install-button" type="button">Install App</button>
+          <button id="install-dismiss" type="button" class="button-secondary">Not now</button>
+        </div>
+      </section>
 
       <div class="app-view active" data-view-panel="builder">
         <section class="bar-shelf-panel" aria-label="Ingredient finder">

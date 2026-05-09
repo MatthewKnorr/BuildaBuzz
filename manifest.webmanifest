@@ -1,0 +1,52 @@
+{
+  "name": "Build a Buzz!",
+  "short_name": "Build Buzz",
+  "description": "Find cocktail recipes you can make from the ingredients on your home bar shelf.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#f4faf6",
+  "theme_color": "#276a5c",
+  "categories": ["food", "lifestyle", "utilities"],
+  "lang": "en-US",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "assets/icons/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/maskable-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "My Bar Shelf",
+      "short_name": "Shelf",
+      "description": "Open your saved ingredient shelf.",
+      "url": "./",
+      "icons": [{ "src": "assets/icons/app-icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Recipe Catalog",
+      "short_name": "Recipes",
+      "description": "Browse the full recipe catalog.",
+      "url": "./?view=recipes",
+      "icons": [{ "src": "assets/icons/app-icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
